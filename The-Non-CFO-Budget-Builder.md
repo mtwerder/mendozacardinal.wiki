@@ -32,6 +32,8 @@ provide insight into key drivers that can be standardized across the entire orga
 
 cool name options
 
+https://www.youtube.com/watch?v=2gxLcIUFs2U&feature=youtu.be
+
 
 
 

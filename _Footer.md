@@ -1,3 +1,7 @@
+
+COURSE:
+https://www.udemy.com/course/the-complete-python-course/?LSNPUBID=QZaBth%2FyPOQ&ranEAID=QZaBth%2FyPOQ&ranMID=39197&ranSiteID=QZaBth_yPOQ-ucFpZpOwo63gKwjqCmZ7Vw
+
 https://realpython.com/python-web-applications/
 
 https://medium.mybridge.co/36-amazing-python-open-source-projects-v-2019-2fe058d79450

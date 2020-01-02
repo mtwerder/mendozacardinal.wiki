@@ -1,3 +1,5 @@
+Google Python:  https://cloud.google.com/python/setup
+
 https://blog.pythonanywhere.com/169/
 
 COURSE:
